@@ -4,7 +4,7 @@
 macOS on the Huawei MateBook X Pro 2020 thanks to [Acidanthera's OpenCore bootloader](https://github.com/acidanthera/OpenCorePkg).
 
 > [!WARNING]
-> > ### Updating your EFI to my latest EFI folder on macOS Sequoia or Tahoe
+> ### Updating your EFI to my latest EFI folder on macOS Sequoia or Tahoe
 > 
 > If you installed `macOS Sequoia or Tahoe` with an earlier version of my EFI folder which required root patching with the `OCLP-Mod` utility and wish to update your EFI to my latest EFI which eliminates the need for root patching, you <ins>**MUST**</ins> roll back the root patches before booting with the new EFI folder. Failing to do so will very likely result in a kernel panic on boot and thus an unbootable system! Please make sure you have a bootable USB stick with a backup of your working EFI folder on hand before proceeding with the update!
 >
