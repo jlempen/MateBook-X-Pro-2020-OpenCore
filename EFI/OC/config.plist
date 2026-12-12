@@ -2255,9 +2255,11 @@
                     <key>bluetoothInternalControllerInfo</key>
                     <data>AAAAAAAAAAAAAAAAAAA=</data>
                     <key>boot-args</key>
-                    <string>revpatch=sbvmm -ibtcompatbeta -amfipassbeta</string>
+                    <string>keepsyms=1 revpatch=sbvmm -ibtcompatbeta -amfipassbeta</string>
                     <key>csr-active-config</key>
                     <data>AwgAAA==</data>
+                    <key>prev-lang:kbd</key>
+                    <string>en-US:0</string>
                     <key>run-efi-updater</key>
                     <string>No</string>
                 </dict>
@@ -2472,7 +2474,7 @@
                 </dict>
                 <dict>
                     <key>Arguments</key>
-                    <string></string>
+                    <string>--preserve-boot</string>
                     <key>Comment</key>
                     <string>Reset NVRAM</string>
                     <key>Enabled</key>
